@@ -17,7 +17,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${jetBrainsMono.variable} h-full antialiased`}
+      className={`${jetBrainsMono.variable} h-full antialiased font-mono`}
     >
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
