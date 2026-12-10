@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
 
+const devHost = process.env.PORTFOLIO_DEV_HOST?.trim();
+
 const nextConfig: NextConfig = {
-  /* config options here */
+  allowedDevOrigins: devHost ? [devHost] : undefined,
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
