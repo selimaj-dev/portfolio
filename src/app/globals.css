@@ -23,3 +23,14 @@ body {
   background: var(--background);
   color: var(--foreground);
 }
+
+.signature-intro {
+  animation: signature-reveal 350ms ease 1900ms forwards;
+}
+
+@keyframes signature-reveal {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}

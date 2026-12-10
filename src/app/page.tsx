@@ -1,9 +1,11 @@
 import Nav from "@/components/Nav";
 import Image from "next/image";
+import Intro from "@/components/Intro";
 
 export default function Home() {
   return (
     <div className="overflow-hidden">
+      <Intro />
       <Nav active="/" />
 
       <div className="flex justify-center">
