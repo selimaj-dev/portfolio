@@ -4,6 +4,7 @@ import Nav from "@/components/Nav";
 import Image from "next/image";
 import Intro from "@/components/Intro";
 import { useState } from "react";
+import Snowfall from "react-snowfall";
 
 export default function Home() {
   const [show, setShow] = useState(false);
@@ -13,10 +14,11 @@ export default function Home() {
       <Intro isOk={() => setShow(true)} />
       {show && (
         <>
+          <Snowfall />
           <Nav active="/" />
 
           <div className="px-4 flex justify-center">
-            <main className="mt-20 h-full w-2xl">
+            <main className="mt-20 h-full w-2xl backdrop-blur-xs">
               <h1 className="text-2xl font-bold">About</h1>
               <div className="mx-auto sm:float-right relative w-max">
                 <Image src="/hat.png" alt="hat" width={869} height={720} className="absolute scale-y-90 -scale-x-90 -top-10 -right-9 sm:-right-19 sm:-top-20 rotate-20" />
@@ -32,7 +34,8 @@ export default function Home() {
             </main>
           </div>
         </>
-      )}
-    </div>
+      )
+      }
+    </div >
   );
 }

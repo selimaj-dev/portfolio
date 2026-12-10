@@ -8,7 +8,7 @@ const pages = [
 
 export default function Nav({ active }: { active: string }) {
   return (
-    <div className="border-b border-white/15 py-4 flex justify-center">
+    <div className="border-b border-white/15 py-4 flex justify-center backdrop-blur-xs">
       <div className="w-2xl px-4 md:px-0">
         <ul className="flex flex-row gap-5">
           {pages.map((page) => (
