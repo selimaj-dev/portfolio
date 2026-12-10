@@ -9,7 +9,7 @@ const pages = [
 export default function Nav({ active }: { active: string }) {
   return (
     <div className="border-b border-white/15 py-4 flex justify-center">
-      <div className="w-3xl">
+      <div className="w-2xl">
         <ul className="flex flex-row gap-5">
           {pages.map((page) => (
             <li key={page.href}><a href={page.href} className={(active === page.href ? "text-white border-b-white" : "border-b-white/10 text-white/60 hover:text-white hover:border-b-white") + " border-b"}>{page.title}</a></li>
