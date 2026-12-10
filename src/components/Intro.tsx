@@ -5,16 +5,17 @@ import { useEffect, useRef, useState } from "react";
 const DURATION = 1900;
 const FADE_DURATION = 350;
 
-export default function Intro() {
+export default function Intro({ isOk }: { isOk: () => void }) {
     const [show, setShow] = useState(false);
 
     useEffect(() => {
         const key = "signature-intro-played";
 
-        if (sessionStorage.getItem(key)) return;
+        if (sessionStorage.getItem(key)) { isOk(); return; }
 
         sessionStorage.setItem(key, "true");
         setShow(true);
+        isOk();
     }, []);
 
     return show ? <SignatureIntro /> : null;
@@ -54,9 +55,9 @@ function SignatureIntro() {
     return (
         <div
             aria-hidden="true"
-            className={`fixed inset-0 z-[100] flex items-center
+            className={`fixed inset-0 z-100 flex items-center
         justify-center bg-background motion-reduce:hidden
-        transition-opacity duration-[350ms]
+        transition-opacity duration-350ms
         ${closing ? "opacity-0 pointer-events-none" : "opacity-100"}`}
         >
             <img
@@ -64,7 +65,7 @@ function SignatureIntro() {
                 src="/signature.svg"
                 alt=""
                 className={`w-48 select-none transition-transform
-    duration-[350ms] ease-out origin-center
+    duration-350ms ease-out origin-center
     ${closing ? "scale-150" : "scale-100"}`}
                 onLoad={() => setLoaded(true)}
                 onError={() => setFinished(true)}
