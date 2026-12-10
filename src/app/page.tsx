@@ -15,7 +15,7 @@ export default function Home() {
         <>
           <Nav active="/" />
 
-          <div className="flex justify-center">
+          <div className="px-4 flex justify-center">
             <main className="mt-20 h-full w-2xl">
               <h1 className="text-2xl font-bold">About</h1>
               <Image src="/pfp.jpg" alt="PFP" width={1200} height={877} className="object-cover rounded-full w-48 h-48 float-right" />
