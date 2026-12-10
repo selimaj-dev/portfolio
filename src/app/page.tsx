@@ -20,7 +20,7 @@ export default function Home() {
           <div className="px-4 flex justify-center">
             <main className="mt-20 h-full w-2xl backdrop-blur-xs">
               <h1 className="text-2xl font-bold">About</h1>
-              <div className="mx-auto sm:float-right relative w-max">
+              <div className="mr-4 sm:mr-8 md:mr-0 float-right relative w-max">
                 <Image src="/hat.png" alt="hat" width={869} height={720} className="absolute scale-y-90 -scale-x-90 -top-10 -right-9 sm:-right-19 sm:-top-20 rotate-20" />
                 <Image src="/pfp.jpg" alt="PFP" width={1200} height={877} className="object-cover rounded-full size-24 sm:size-48" />
               </div>
@@ -34,8 +34,7 @@ export default function Home() {
             </main>
           </div>
         </>
-      )
-      }
+      )}
     </div >
   );
 }
