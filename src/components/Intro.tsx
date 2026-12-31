@@ -69,6 +69,7 @@ function SignatureIntro() {
         alt=""
         className={`w-48 select-none transition-transform
     duration-350ms ease-out origin-center
+    ${loaded ? "animate-[intro-zoom_500ms_cubic-bezier(0.16,1,0.3,1)]" : ""}
     ${closing ? "scale-150" : "scale-100"}`}
         onLoad={() => setLoaded(true)}
         onError={() => setFinished(true)}

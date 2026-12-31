@@ -28,3 +28,12 @@ body {
     visibility: hidden;
   }
 }
+
+@keyframes intro-zoom {
+  from {
+    transform: scale(10);
+  }
+  to {
+    transform: scale(1);
+  }
+}
